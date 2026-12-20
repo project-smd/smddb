@@ -11,7 +11,7 @@ jobs:
     name: Licence headers
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       # Pure git and shell, and the only gate this repository has: there is nothing here to
       # compile, so a missing header would otherwise never be noticed by anything.
       - name: Check SPDX headers
